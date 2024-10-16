@@ -19,7 +19,7 @@ git -C opencv_contrib checkout 4.x
 ```
 
 # Configure and Build
-- Configure
+- Configure - generate build scripts for the preferred build system:
 ```console
 mkdir -p build && cd build
 cmake -GNinja -DOPENCV_EXTRA_MODULES_PATH=../opencv_contrib/modules ../opencv
