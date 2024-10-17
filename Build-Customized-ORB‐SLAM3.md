@@ -25,6 +25,6 @@ make -j2
 ```console
 cd ~/ORB-SLAM3-STEREO-FIXED/Thirdparty/g2o/
 mkdir build && cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release
-make -j2
+cmake .. -DCMAKE_BUILD_TYPE=Release - GNinja
+ninja
 ```
