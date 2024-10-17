@@ -20,3 +20,11 @@ mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
 make -j2
 ```
+
+# 3 Build customized g2o
+```console
+cd ~/ORB-SLAM3-STEREO-FIXED/Thirdparty/g2o/
+mkdir build && cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release
+make -j2
+```
