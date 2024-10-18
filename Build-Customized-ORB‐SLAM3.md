@@ -30,7 +30,7 @@ ninja
 ```
 
 # 4 Build Sophus
-## Downgrade `gcc` and `g++` to 11.4
+## 4.1 Downgrade `gcc` and `g++` to 11.4
 ```console
 sudo apt install gcc-11 g++-11
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-11 1
@@ -40,7 +40,7 @@ gcc -v
 g++ -v
 ```
 
-## Build
+## 4.2 Build
 ```console
 cd ~/ORB-SLAM3-STEREO-FIXED/Thirdparty/Sophus/
 mkdir build && cd build
