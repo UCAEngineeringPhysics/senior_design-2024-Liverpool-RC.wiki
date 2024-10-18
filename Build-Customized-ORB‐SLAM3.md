@@ -35,7 +35,7 @@ ninja
 sudo apt install gcc-11 g++-11
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-11 1
 sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-11 1
-# You can check if downgrade taking effect by
+# check downgrade taking effect by
 gcc -v
 g++ -v
 ```
@@ -67,7 +67,7 @@ tar -xf ORBvoc.txt.tar.gz
 sudo apt install gcc-14 g++-14
 sudo ln -sf /usr/bin/gcc-14 /usr/bin/gcc
 sudo ln -sf /usr/bin/g++-14 /usr/bin/g++
-# You can check if upgrade taking effect by
+# check upgrade taking effect by
 gcc -v
 g++ -v
 ```
