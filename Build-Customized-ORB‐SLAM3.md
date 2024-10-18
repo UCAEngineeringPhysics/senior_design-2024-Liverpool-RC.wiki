@@ -18,7 +18,7 @@ sudo apt install libboost-serialization-dev
 cd ~/ORB-SLAM3-STEREO-FIXED/Thirdparty/DBoW2/
 mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
-make -j2
+make -j4
 ```
 
 # 3 Build customized g2o
@@ -29,14 +29,25 @@ cmake .. -DCMAKE_BUILD_TYPE=Release -GNinja
 ninja
 ```
 
-# 3 Build Sophus
+# 4 Build Sophus
+## Downgrade `gcc` and `g++` to 11.4
+```console
+sudo apt install gcc-11 g++-11
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-11 1
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-11 1
+# You can check if downgrade taking effect by
+gcc -v
+g++ -v
+```
+
+## Build
 ```console
 cd ~/ORB-SLAM3-STEREO-FIXED/Thirdparty/Sophus/
 mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
-make -j2
+make -j4
 ```
-However, get error as follows
+If not build with `gcc-11`, you may get error as follows
 ```console
 inlined from ‘Sophus::Sim2Base<Derived>::Tangent Sophus::Sim2Base<Derived>::log() const [with Derived = Sophus::Sim2<float>]’ at /home/pbd0/ORB-SLAM3-STEREO-FIXED/Thirdparty/Sophus/sophus/sim2.hpp:158:23:
 /usr/lib/gcc/aarch64-linux-gnu/13/include/arm_neon.h:12531:36: error: array subscript ‘__Float32x4_t[0]’ is partly outside array bounds of ‘Eigen::internal::plain_matrix_type<Eigen::Product<Eigen::Matrix<float, 2, 2>, Eigen::Matrix<float, 2, 1>, 0>, Eigen::Dense>::type [1]’ {aka ‘Eigen::Matrix<float, 2, 1> [1]’} [-Werror=array-bounds=]
