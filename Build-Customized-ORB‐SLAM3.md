@@ -39,6 +39,7 @@ sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-11 1
 gcc -v
 g++ -v
 ```
+Refer to the [solution](https://askubuntu.com/questions/1229774/how-to-use-an-older-version-of-gcc).
 
 ## 4.2 Build
 ```console
