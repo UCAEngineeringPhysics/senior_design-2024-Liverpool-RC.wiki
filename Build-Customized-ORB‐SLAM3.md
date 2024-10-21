@@ -7,9 +7,9 @@ cd ORB-SLAM3-STEREO-FIXED
 
 # 2 Build customized DBoW2
 ```console
-# get opencv4.6
-sudo apt install libopencv-dev 
-export OpenCV_DIR=/usr/share/opencv4/
+# get opencv4.6, cv_bridge may take care of this
+# sudo apt install libopencv-dev 
+# export OpenCV_DIR=/usr/share/opencv4/ 
 
 # Get Boost Serialization
 sudo apt install libboost-serialization-dev
