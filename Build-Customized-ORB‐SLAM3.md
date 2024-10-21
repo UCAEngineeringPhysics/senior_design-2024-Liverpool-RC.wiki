@@ -17,8 +17,8 @@ sudo apt install libboost-serialization-dev
 # Build
 cd ~/ORB-SLAM3-STEREO-FIXED/Thirdparty/DBoW2/
 mkdir build && cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release
-make -j4
+cmake .. -DCMAKE_BUILD_TYPE=Release -GNinja
+ninja
 ```
 
 # 3 Build customized g2o
@@ -45,8 +45,9 @@ Refer to the [solution](https://askubuntu.com/questions/1229774/how-to-use-an-ol
 ```console
 cd ~/ORB-SLAM3-STEREO-FIXED/Thirdparty/Sophus/
 mkdir build && cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release
-make -j4
+cmake .. -DCMAKE_BUILD_TYPE=Release -GNinja
+ninja
+sudo ninja install
 ```
 If not build with `gcc-11`, you may get error as follows
 ```console
