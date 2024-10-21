@@ -9,5 +9,8 @@ Replace `cv_bridge.h` with `cv_bridge.hpp`. Inspired by [this](https://github.co
 ## Fix:
 ```console
 export LDFLAGS="-Wl,--copy-dt-needed-entries"
+cd ~/ros_ws
+rm -rf build/ install/ log/
+colcon build --symlink-install
 ```
 Refer to [post](https://zhangboyi.gitlab.io/post/2020-09-14-resolve-dso-missing-from-command-line-error/).
