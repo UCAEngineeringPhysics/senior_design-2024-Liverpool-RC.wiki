@@ -1,13 +1,20 @@
+# 1 Get Pangolin
 ```console
-# Get Pangolin
 cd ~
 git clone --recursive https://github.com/stevenlovegrove/Pangolin.git
-cd Pangolin
+cd ~/Pangolin
+```
 
-# Install dependencies (as described above, or your preferred method)
+# 2 Install dependencies (as described above, or your preferred method)
+```console
+cd ~/Pangolin
 ./scripts/install_prerequisites.sh recommended
+```
 
-# May need to manually execute following two lines
+# 3 Build & Install
+```console
 cmake -B build -GNinja
 cmake --build build
+cd build
+sudo ninja install
 ```
