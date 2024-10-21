@@ -83,5 +83,5 @@ sudo apt install libssl-dev
 cd ~/ORB-SLAM3-STEREO-FIXED/
 mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
-make -j1  # using 4 cores may lead to an error
+make -j2  # using 4 cores may lead to an error
 ```
