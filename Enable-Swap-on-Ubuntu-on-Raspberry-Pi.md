@@ -14,7 +14,7 @@ Refer to this [guide](https://linuxize.com/post/how-to-add-swap-space-on-ubuntu-
 # 2 Create New SWAP
   1. Create swap file
   ```console
-  sudo fallocate -l 2G /swapfile
+  sudo fallocate -l 4G /swapfile
   ```
   2. Change permission of swap file
   ```console
